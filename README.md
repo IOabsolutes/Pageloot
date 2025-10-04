@@ -550,28 +550,3 @@ python manage.py migrate
 ```bash
 python manage.py runserver 8080
 ```
-
----
-
-## 📄 License
-
-This project is for demonstration purposes (Pageloot test task).
-
-## 👤 Author
-
-Developed as a test task for Pageloot.
-
----
-
-## 🎉 Summary
-
-This Django REST API provides a complete expense tracking system with:
-
-- ✅ Full CRUD operations for Users and Expenses
-- ✅ Date range filtering
-- ✅ Monthly category summaries
-- ✅ Comprehensive validation
-- ✅ Clean, RESTful API design
-- ✅ Well-documented endpoints
-
-For questions or issues, refer to Django and Django REST Framework documentation.
